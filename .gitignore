@@ -1,6 +1,7 @@
 # Simulation waveforms and compiled binaries
 *.vcd
 *.vvp
+sim/build/
 
 # Python cache & compiled bytecode
 __pycache__/
@@ -8,8 +9,17 @@ __pycache__/
 *$py.class
 .pytest_cache/
 
-# AI chat / conversation export logs
+# Packaging & local backups
+build/
+dist/
+*.spec
+ai/models_v1_backup/
+
+# Private / personal / scratch files
 FULL_CONVERSATION_HISTORY.*
+tools/generate_resume_docx.py
+test_custom_out*.png
+gowin/*.gprj.user
 
 # OS & temporary files
 .DS_Store

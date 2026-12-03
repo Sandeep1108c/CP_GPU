@@ -347,9 +347,9 @@ game_assets/
 
 ## 🎨 Opening Files in LibreSprite
 
-1. Launch **LibreSprite** (located in your Downloads: `C:\\Users\\sande\\Downloads\\libresprite-development-windows-x86_64\\libresprite.exe`).
+1. Launch **LibreSprite** (or **Aseprite**).
 2. Go to **File -> Open** (or press `Ctrl + O`).
-3. Navigate to `D:\\CP GPU\\game_assets\\libresprite\\`.
+3. Navigate to `game_assets/libresprite/` inside this repository.
 4. Select any `.aseprite` or `.ase` file!
 
 ### 🎬 Playing Character Walk Animations
