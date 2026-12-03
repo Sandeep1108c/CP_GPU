@@ -1,6 +1,6 @@
 # How to Open and Edit Game Assets in LibreSprite
 
-This folder contains the complete, pixel-perfect 2D art asset collection for the **Custom FPGA-Based GPU RPG Console** project at **Woxsen University**.
+This folder contains the complete, pixel-perfect 2D art asset collection for the **Custom FPGA-Based GPU RPG Console (*Catch da Thief*)** project.
 
 All asset files are generated natively in the **LibreSprite / Aseprite (.aseprite and .ase)** format, giving you full access to animation timelines, frame tags, layers, and pixel grids.
 
@@ -59,7 +59,3 @@ When you make edits in LibreSprite:
 1. Save your project file: `Ctrl + S` (saves `.aseprite` preserving all layers & frames).
 2. Export as a sprite sheet: **File -> Export Sprite Sheet** (`Ctrl + Alt + Shift + S`).
 3. Export single image / GIF: **File -> Save As / Export** (`Ctrl + Shift + S`).
-
----
-**Institution:** Woxsen University — School of Technology  
-**Supervisor:** Dr. Bhanu Prakash  

@@ -1,10 +1,8 @@
-# Custom FPGA-Based 2D GPU & Edge AI Console — *"Find the Thief"*
+# Custom FPGA-Based 2D GPU & Edge AI Console — *"Catch da Thief"*
 
-**Institution:** Woxsen University — School of Technology  
-**Supervisor:** Dr. Bhanu Prakash  
 **Hardware Targets:** Sipeed Tang Nano 20K (Gowin `GW2AR-LV18QN88C8/I7`) + ESP32-S3-DevKitC-1  
 
-A custom 2D graphics card built from scratch in **synthesizable Verilog RTL**, paired over SPI with an **ESP32-S3** host running a custom **4.79M-parameter INT8 nanoGPT** model completely offline. Together, they power *"Find the Thief"*, an interactive 640×480 @ 60 Hz HDMI mystery RPG.
+A custom 2D graphics card built from scratch in **synthesizable Verilog RTL**, paired over SPI with an **ESP32-S3** host running a custom **4.79M-parameter INT8 nanoGPT** model completely offline. Together, they power *"Catch da Thief"*, an interactive 640×480 @ 60 Hz HDMI mystery RPG.
 
 ---
 
